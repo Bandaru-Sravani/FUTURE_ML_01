@@ -39,3 +39,7 @@ The models have limited predictive performance on this dataset. Further improvem
 
 ## Conclusion
 This project demonstrates text preprocessing, feature extraction, machine learning model training, and evaluation for customer support ticket classification and prioritization.
+
+### Dataset Availability
+
+The dataset is not included in this repository. Users must download the dataset separately and place the anonymized CSV file in the project folder before running the Python program.
