@@ -1,0 +1,27 @@
+# RESUME
+
+**Name:** Priya Reddy
+
+**Education:**
+- B.Tech – Information Technology
+
+**Technical Skills:**
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git
+
+**Experience:**
+- Fresher
+- Completed academic programming projects.
+
+**Projects:**
+1. Student Database Management using Python and SQL.
+2. Personal Portfolio Website using HTML and CSS.
+
+**Strengths:**
+- Communication Skills
+- Problem-solving
+- Teamwork

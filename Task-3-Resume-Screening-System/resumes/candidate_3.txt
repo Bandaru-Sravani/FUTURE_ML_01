@@ -1,0 +1,26 @@
+# RESUME
+
+**Name:** Arjun Kumar
+
+**Education:**
+- B.Tech – Electronics and Communication Engineering
+
+**Technical Skills:**
+- Java
+- C Programming
+- HTML
+- CSS
+- Basic SQL
+
+**Experience:**
+- Fresher
+- Participated in technical workshops.
+
+**Projects:**
+1. Smart Home Automation using IoT.
+2. Basic Website Development using HTML and CSS.
+
+**Strengths:**
+- Communication Skills
+- Teamwork
+- Quick Learning

@@ -1,0 +1,21 @@
+Job Role: Python Developer
+
+We are looking for a Python Developer with knowledge of Python programming, SQL, HTML, CSS, JavaScript, Django, Flask, REST API, Git, and Machine Learning.
+
+Required Skills:
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Django
+- Flask
+- REST API
+- Git
+- Machine Learning
+
+Preferred Qualifications:
+- Knowledge of database management.
+- Understanding of web development.
+- Problem-solving skills.
+- Knowledge of software development.

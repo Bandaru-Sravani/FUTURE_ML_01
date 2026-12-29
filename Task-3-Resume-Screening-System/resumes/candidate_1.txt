@@ -1,0 +1,29 @@
+# RESUME
+
+**Name:** Rahul Sharma
+
+**Education:**
+- B.Tech – Computer Science
+
+**Technical Skills:**
+- Python
+- SQL
+- HTML, CSS, JavaScript
+- Django and Flask
+- REST API
+- Git
+- Machine Learning
+
+**Experience:**
+- Completed a Python Development Internship.
+- Worked on web development projects.
+
+**Projects:**
+1. Student Management System using Python and SQL.
+2. Machine Learning-based Prediction Project.
+3. Web Application using Django.
+
+**Strengths:**
+- Problem-solving
+- Programming
+- Database Management
