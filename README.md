@@ -51,6 +51,33 @@ The projects focus on applying Python, Data Analysis, and Machine Learning techn
 
 **Project Folder:** `Task-2-Support-Ticket-Classification`
 
+### Task 3: Resume Screening System
+
+**Objective:** Develop a Python-based system to screen and rank candidates by comparing their resumes with a given job description.
+
+**Technologies Used:**
+- Python
+- Pandas
+- NLTK
+- Scikit-learn
+- TF-IDF
+- Cosine Similarity
+- Matplotlib
+
+**Key Activities:**
+- Resume text cleaning and preprocessing
+- Required skill extraction
+- Job description analysis
+- Skill matching score calculation
+- Resume similarity scoring
+- Missing skill identification
+- Candidate ranking
+- Best candidate identification
+- Candidate comparison visualization
+- CSV result generation
+
+**Project Folder:** `Task-3-Resume-Screening-System`
+
 ## Tools and Technologies
 
 - Python
@@ -58,6 +85,8 @@ The projects focus on applying Python, Data Analysis, and Machine Learning techn
 - GitHub
 - Machine Learning
 - Natural Language Processing
+- Data Analysis
+- Data Visualization
 
 ## Repository Structure
 
@@ -74,18 +103,32 @@ FUTURE_ML_01/
 │   ├── Future_Sales_Forecast.png
 │   └── Figure_1.png to Figure_6.png
 │
-└── Task-2-Support-Ticket-Classification/
+├── Task-2-Support-Ticket-Classification/
+│   ├── README.md
+│   ├── main.py
+│   ├── category_confusion_matrix.png
+│   └── priority_confusion_matrix.png
+│
+└── Task-3-Resume-Screening-System/
     ├── README.md
-    ├── main.py
-    ├── category_confusion_matrix.png
-    └── priority_confusion_matrix.png
+    ├── resume_screening.py
+    ├── job_description.txt
+    ├── candidate_comparison.png
+    ├── candidate_screening_results.csv
+    │
+    └── resumes/
+        ├── candidate_1.txt
+        ├── candidate_2.txt
+        └── candidate_3.txt
+
 ```
 
 ## Internship Details
 
-**Organization:** Future Interns  
+**Organization:** Future Interns
+
 **Domain:** Machine Learning
 
 ## Conclusion
 
-Through these projects, I gained practical experience in data preprocessing, data analysis, data visualization, Machine Learning model development, Natural Language Processing, and model evaluation using Python.
+Through these projects, I gained practical experience in data preprocessing, data analysis, data visualization, Machine Learning techniques, Natural Language Processing, resume screening, and candidate ranking using Python.
